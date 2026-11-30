@@ -10,7 +10,7 @@ I'm also studying Data Science at Universitas Cakrawala, moving deeper into data
 
 | Project | What it does | Result | Stack |
 |---|---|---|---|
-| **SETARA + FDS** | Settlement, dispute & daily fraud detection for QRIS | Daily processing 3–4 h → 1–2 h, −80% human error | Python, pandas, SFTP/REST API |
+| [**SETARA + FDS**](https://github.com/rnurfurqon-wq/setara-qris-recon-demo) | Settlement, dispute & daily fraud detection for QRIS | Daily processing 3–4 h → 1–2 h, −80% human error | Python, pandas, SFTP/REST API |
 | [**OCR KTP & CDD**](https://github.com/rnurfurqon-wq/ktp-ocr-cdd-demo) | Merchant onboarding screening with DTTOT matching | 50 → 500 KTP/hour, NIK accuracy 68.2% → 99.2% | Python, Azure AI Vision, EasyOCR |
 | **Arus Dana** | Multi-bank reconciliation & cashflow map | 6+ bank statement formats parsed automatically | Python, SQLite |
 | **HRIS** | Attendance, leave & approvals | Matches HR's Excel recap for 27/28 employees | Django, SQLite, PWA |
