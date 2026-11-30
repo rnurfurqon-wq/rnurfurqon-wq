@@ -14,7 +14,7 @@ I'm also studying Data Science at Universitas Cakrawala, moving deeper into data
 | [**OCR KTP & CDD**](https://github.com/rnurfurqon-wq/ktp-ocr-cdd-demo) | Merchant onboarding screening with DTTOT matching | 50 → 500 KTP/hour, NIK accuracy 68.2% → 99.2% | Python, Azure AI Vision, EasyOCR |
 | [**Arus Dana**](https://github.com/rnurfurqon-wq/arus-dana-demo) | Multi-bank reconciliation & cashflow map | 6+ bank statement formats parsed automatically | Python, SQLite |
 | [**HRIS**](https://github.com/rnurfurqon-wq/hris-demo) | Attendance, leave & approvals | Matches HR's Excel recap for 27/28 employees | Django, SQLite, PWA |
-| **Sales BI** | Sales, region & return-rate dashboards | 9 analysis pages on a star schema | Power BI, DAX, SQL Server |
+| [**Sales BI**](https://github.com/rnurfurqon-wq/sales-bi-demo) | Sales, region & return-rate dashboards | 9 analysis pages on a star schema | Power BI, DAX, SQL Server |
 | [**NgBlu**](https://github.com/rnurfurqon-wq/ngblu) | AI interview coach (hackathon) | Flags 9 interview blunder types live | Claude API, Web Speech API |
 
 Internal tools are shown with dummy data only. Linked projects have a public demo repo with fictional data. Try the live demos at **[rizalnurfurqon.pythonanywhere.com](https://rizalnurfurqon.pythonanywhere.com)**.
