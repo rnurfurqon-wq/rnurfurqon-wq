@@ -11,13 +11,13 @@ I'm also studying Data Science at Universitas Cakrawala, moving deeper into data
 | Project | What it does | Result | Stack |
 |---|---|---|---|
 | **SETARA + FDS** | Settlement, dispute & daily fraud detection for QRIS | Daily processing 3–4 h → 1–2 h, −80% human error | Python, pandas, SFTP/REST API |
-| **OCR KTP & CDD** | Merchant onboarding screening with DTTOT matching | 50 → 500 KTP/hour, NIK accuracy 68.2% → 99.2% | Python, Azure AI Vision, EasyOCR |
+| [**OCR KTP & CDD**](https://github.com/rnurfurqon-wq/ktp-ocr-cdd-demo) | Merchant onboarding screening with DTTOT matching | 50 → 500 KTP/hour, NIK accuracy 68.2% → 99.2% | Python, Azure AI Vision, EasyOCR |
 | **Arus Dana** | Multi-bank reconciliation & cashflow map | 6+ bank statement formats parsed automatically | Python, SQLite |
 | **HRIS** | Attendance, leave & approvals | Matches HR's Excel recap for 27/28 employees | Django, SQLite, PWA |
 | **Sales BI** | Sales, region & return-rate dashboards | 9 analysis pages on a star schema | Power BI, DAX, SQL Server |
 | [**NgBlu**](https://github.com/rnurfurqon-wq/ngblu) | AI interview coach (hackathon) | Flags 9 interview blunder types live | Claude API, Web Speech API |
 
-Internal tools are shown with dummy data only. Try the live demos at **[rizalnurfurqon.pythonanywhere.com](https://rizalnurfurqon.pythonanywhere.com)**.
+Internal tools are shown with dummy data only. Linked projects have a public demo repo with fictional data. Try the live demos at **[rizalnurfurqon.pythonanywhere.com](https://rizalnurfurqon.pythonanywhere.com)**.
 
 ## Tools I use
 
